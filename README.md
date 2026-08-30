@@ -1,3 +1,5 @@
+
+
 # marionette.compositelayout
 
 [Marionette](http://marionettejs.com) layout that allows to define subviews inside regions in a declarative manner.
@@ -40,6 +42,7 @@ var DashboardLayout = Marionette.CompositeLayout.extend({
 });
 
 var dashboard = new DashboardLayout();
+dashboard.render();
 ```
 
 ## License
